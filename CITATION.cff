@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Se usar estes dados, cite assim."
+type: dataset
+title: "Observatório da locação de máquinas no Brasil 2026 — dados agregados"
+authors:
+  - name: "NanoIris"
+    website: "https://nanoiris.com"
+    email: "intelligence@nanoiris.com"
+version: "2026.12"
+date-released: 2026-12-08
+doi: "10.5281/zenodo.24979988"
+license: CC-BY-4.0
+url: "https://locadorasdemaquinas.com.br/observatorio"
+repository: "https://doi.org/10.5281/zenodo.24979988"
+abstract: "Aggregated tables from the 2026 Observatory of machinery and equipment rental in Brazil by NanoIris: 10,173 rental establishments with an active CNPJ by state, per 100,000 inhabitants (IBGE 2025), public rental contracts from PNCP, and the price ranges (quartiles, BRL) paid or budgeted by Brazilian public bodies to rent generators, aerial platforms and construction machines (PNCP, Jul 2024 - Nov 2026). No company or personal names. Data in Portuguese; licence CC BY 4.0."
+keywords:
+  - "locação de máquinas"
+  - "aluguel de equipamentos"
+  - "locadoras"
+  - "PNCP"
+  - "compras públicas"
+  - "Receita Federal"
+  - "IBGE"
+  - "Brasil"
+  - "open data"
